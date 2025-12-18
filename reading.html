@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>多益閱讀測驗整合（三主題共 30 題）</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f4f4f9;
+      margin:0;
+      padding:20px;
+      color:#333;
+    }
+    h1{
+      text-align:center;
+      margin:10px 0 20px;
+    }
+    .topbar{
+      max-width:980px;
+      margin:0 auto 16px;
+      display:flex;
+      gap:10px;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+    .topbar a, .topbar button{
+      padding:10px 14px;
+      border-radius:10px;
+      border:none;
+      cursor:pointer;
+      text-decoration:none;
+      background:#2d6cdf;
+      color:#fff;
+      font-size:14px;
+    }
+    .topbar a:hover, .topbar button:hover{ opacity:.9; }
+
+    .wrap{ max-width:980px; margin:0 auto; }
+
+    .topic-title{
+      margin:30px 0 10px;
+      background:#5D3FD3;
+      color:#fff;
+      padding:12px 14px;
+      border-radius:12px;
+      font-size:20px;
+      font-weight:700;
+    }
+    .section-title{
+      font-size:18px;
+      margin-top:14px;
+      font-weight:700;
+      color:#444;
+    }
+    .article{
+      background:#fff;
+      padding:18px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom:14px;
+      line-height:1.7;
+    }
+    .question{
+      margin:12px 0;
+      padding:14px;
+      background:#fff;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.06);
+    }
+    .question p{
+      margin:0 0 10px;
+      font-size:15px;
+    }
+    .choices{
+      list-style:none;
+      padding:0;
+      margin:0;
+    }
+    .choices li{ margin:8px 0; }
+    .choices input{ margin-right:8px; }
+
+    .answer-explanation{
+      margin-top:10px;
+      padding:10px;
+      border-radius:10px;
+      display:none;
+      font-size:14px;
+      line-height:1.55;
+    }
+
+    .divider{
+      height:1px;
+      background:rgba(0,0,0,0.10);
+      margin:18px 0;
+    }
+
+    .submit-btn{
+      display:block;
+      margin:18px auto 6px;
+      padding:12px 22px;
+      font-size:16px;
+      background:#27ae60;
+      color:#fff;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+    }
+    .submit-btn:hover{ opacity:.92; }
+
+    .result{
+      margin:10px auto 0;
+      text-align:center;
+      font-weight:800;
+      font-size:18px;
+    }
+    .subresult{
+      text-align:center;
+      color:#555;
+      margin-top:6px;
+      font-size:14px;
+    }
+
+    .final{
+      background:#fff;
+      padding:16px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.06);
+      margin:22px 0 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>多益閱讀測驗整合（三主題共 30 題）</h1>
+
+  <div class="topbar">
+    <a href="index.html">⬅ 回首頁</a>
+    <button type="button" onclick="scrollToTop()">⬆ 回最上面</button>
+    <button type="button" onclick="showAllAnswers()">📌 顯示所有解析</button>
+  </div>
+
+  <div class="wrap">
+
+    <!-- =========================================================
+         主題 1｜職場辦公室 Office (10題)
+    ========================================================== -->
+    <div class="topic-title">主題 1｜職場辦公室 Office</div>
+
+    <div class="section-title">閱讀理解 - 1</div>
+    <div class="article">
+      <p><strong>文章 1:</strong></p>
+      <p>In today's office environment, effective communication is more important than ever. Companies are placing greater emphasis on collaboration and teamwork, and this requires clear and efficient communication between colleagues. Many offices are adopting open-plan layouts to encourage interaction and the exchange of ideas.</p>
+      <p>However, open-plan offices have their challenges. While they may promote teamwork, they can also lead to distractions. For example, conversations between coworkers, the noise from phones, and the constant movement of employees can interrupt concentration. To mitigate these challenges, companies are now introducing designated quiet zones or soundproof booths for employees who need to focus on tasks that require deep concentration.</p>
+      <p>Another challenge is the rise of remote work. As technology improves, employees are increasingly able to work from home or other locations. While this provides flexibility, it also means that communication can become more fragmented. Without face-to-face interactions, employees may feel isolated, and it may be harder to collaborate effectively.</p>
+      <p>Despite these challenges, most companies are working hard to create a balanced and productive office environment. Offering flexible working hours, encouraging virtual meetings, and fostering a culture of openness and transparency are some of the strategies that companies use to improve workplace communication and productivity.</p>
+    </div>
+
+    <!-- Office Q1-5 -->
+    <div class="question">
+      <p><strong>問題 1:</strong> According to the article, what is one benefit of open-plan offices?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q1" value="a" onclick="showAnswer('office',1,'a')"> They encourage face-to-face interactions.</label></li>
+        <li><label><input type="radio" name="office_q1" value="b" onclick="showAnswer('office',1,'b')"> They provide employees with more privacy.</label></li>
+        <li><label><input type="radio" name="office_q1" value="c" onclick="showAnswer('office',1,'c')"> They reduce the need for communication.</label></li>
+        <li><label><input type="radio" name="office_q1" value="d" onclick="showAnswer('office',1,'d')"> They are cheaper to design and build.</label></li>
+      </ul>
+      <div id="office_answer1" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 2:</strong> What is one challenge of remote work mentioned in the article?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q2" value="a" onclick="showAnswer('office',2,'a')"> Employees may feel isolated without face-to-face interactions.</label></li>
+        <li><label><input type="radio" name="office_q2" value="b" onclick="showAnswer('office',2,'b')"> Remote work increases employee turnover.</label></li>
+        <li><label><input type="radio" name="office_q2" value="c" onclick="showAnswer('office',2,'c')"> Remote work leads to more distractions.</label></li>
+        <li><label><input type="radio" name="office_q2" value="d" onclick="showAnswer('office',2,'d')"> Remote work reduces communication efficiency.</label></li>
+      </ul>
+      <div id="office_answer2" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 3:</strong> What is one strategy companies are using to address the challenges of open-plan offices?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q3" value="a" onclick="showAnswer('office',3,'a')"> Offering remote work opportunities.</label></li>
+        <li><label><input type="radio" name="office_q3" value="b" onclick="showAnswer('office',3,'b')"> Creating designated quiet zones.</label></li>
+        <li><label><input type="radio" name="office_q3" value="c" onclick="showAnswer('office',3,'c')"> Encouraging more meetings.</label></li>
+        <li><label><input type="radio" name="office_q3" value="d" onclick="showAnswer('office',3,'d')"> Reducing office space.</label></li>
+      </ul>
+      <div id="office_answer3" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 4:</strong> What is a disadvantage of open-plan offices mentioned in the article?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q4" value="a" onclick="showAnswer('office',4,'a')"> They encourage individual work.</label></li>
+        <li><label><input type="radio" name="office_q4" value="b" onclick="showAnswer('office',4,'b')"> They can lead to distractions and loss of concentration.</label></li>
+        <li><label><input type="radio" name="office_q4" value="c" onclick="showAnswer('office',4,'c')"> They decrease communication between coworkers.</label></li>
+        <li><label><input type="radio" name="office_q4" value="d" onclick="showAnswer('office',4,'d')"> They make the work environment more stressful.</label></li>
+      </ul>
+      <div id="office_answer4" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 5:</strong> What is a challenge mentioned for companies that offer remote work?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q5" value="a" onclick="showAnswer('office',5,'a')"> Lack of productivity in employees.</label></li>
+        <li><label><input type="radio" name="office_q5" value="b" onclick="showAnswer('office',5,'b')"> Employees may feel isolated and find it harder to collaborate.</label></li>
+        <li><label><input type="radio" name="office_q5" value="c" onclick="showAnswer('office',5,'c')"> Increased cost of technology.</label></li>
+        <li><label><input type="radio" name="office_q5" value="d" onclick="showAnswer('office',5,'d')"> Employees do not want to work from home.</label></li>
+      </ul>
+      <div id="office_answer5" class="answer-explanation"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">閱讀理解 - 2</div>
+    <div class="article">
+      <p><strong>文章 2:</strong></p>
+      <p>In the modern workplace, employees are increasingly being asked to work in teams. Teamwork is essential for completing complex tasks that require multiple skills and perspectives. However, not all employees thrive in team environments. Some may prefer to work independently and struggle with group dynamics.</p>
+      <p>To improve teamwork, companies are focusing on building strong team cultures. This includes activities that foster trust, cooperation, and open communication. Team-building exercises such as brainstorming sessions, collaborative projects, and team outings are common in many organizations.</p>
+      <p>One key factor in successful teamwork is the ability to resolve conflicts. In any group, disagreements are inevitable. Effective communication and conflict resolution skills are essential to ensure that conflicts do not hinder the team's progress. Companies are encouraging employees to develop these skills through training and mentorship programs.</p>
+      <p>Ultimately, effective teamwork not only enhances productivity but also creates a positive work environment where employees feel valued and motivated. Companies that prioritize teamwork are often more successful in achieving their goals and retaining top talent.</p>
+    </div>
+
+    <!-- Office Q6-10 -->
+    <div class="question">
+      <p><strong>問題 6:</strong> Why is teamwork important in the workplace?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q6" value="a" onclick="showAnswer('office',6,'a')"> It allows employees to work independently.</label></li>
+        <li><label><input type="radio" name="office_q6" value="b" onclick="showAnswer('office',6,'b')"> It helps complete tasks that require multiple skills and perspectives.</label></li>
+        <li><label><input type="radio" name="office_q6" value="c" onclick="showAnswer('office',6,'c')"> It reduces employee collaboration.</label></li>
+        <li><label><input type="radio" name="office_q6" value="d" onclick="showAnswer('office',6,'d')"> It creates competition between employees.</label></li>
+      </ul>
+      <div id="office_answer6" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 7:</strong> What is one way companies are improving teamwork?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q7" value="a" onclick="showAnswer('office',7,'a')"> By promoting individual work.</label></li>
+        <li><label><input type="radio" name="office_q7" value="b" onclick="showAnswer('office',7,'b')"> By organizing team-building exercises.</label></li>
+        <li><label><input type="radio" name="office_q7" value="c" onclick="showAnswer('office',7,'c')"> By reducing the number of meetings.</label></li>
+        <li><label><input type="radio" name="office_q7" value="d" onclick="showAnswer('office',7,'d')"> By encouraging competition between teams.</label></li>
+      </ul>
+      <div id="office_answer7" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 8:</strong> According to the article, what is important for successful teamwork?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q8" value="a" onclick="showAnswer('office',8,'a')"> Communication and conflict resolution skills.</label></li>
+        <li><label><input type="radio" name="office_q8" value="b" onclick="showAnswer('office',8,'b')"> Allowing employees to work alone.</label></li>
+        <li><label><input type="radio" name="office_q8" value="c" onclick="showAnswer('office',8,'c')"> Strict supervision from managers.</label></li>
+        <li><label><input type="radio" name="office_q8" value="d" onclick="showAnswer('office',8,'d')"> Limiting team meetings.</label></li>
+      </ul>
+      <div id="office_answer8" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 9:</strong> How do companies handle conflicts in teams?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q9" value="a" onclick="showAnswer('office',9,'a')"> By allowing conflicts to resolve naturally.</label></li>
+        <li><label><input type="radio" name="office_q9" value="b" onclick="showAnswer('office',9,'b')"> By providing training and mentorship programs.</label></li>
+        <li><label><input type="radio" name="office_q9" value="c" onclick="showAnswer('office',9,'c')"> By assigning blame to one person.</label></li>
+        <li><label><input type="radio" name="office_q9" value="d" onclick="showAnswer('office',9,'d')"> By removing employees from the team.</label></li>
+      </ul>
+      <div id="office_answer9" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 10:</strong> What is one outcome of effective teamwork, according to the article?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="office_q10" value="a" onclick="showAnswer('office',10,'a')"> Increased employee turnover.</label></li>
+        <li><label><input type="radio" name="office_q10" value="b" onclick="showAnswer('office',10,'b')"> Improved productivity and a positive work environment.</label></li>
+        <li><label><input type="radio" name="office_q10" value="c" onclick="showAnswer('office',10,'c')"> More competition between employees.</label></li>
+        <li><label><input type="radio" name="office_q10" value="d" onclick="showAnswer('office',10,'d')"> Less employee satisfaction.</label></li>
+      </ul>
+      <div id="office_answer10" class="answer-explanation"></div>
+    </div>
+
+    <!-- =========================================================
+         主題 2｜旅遊與交通 Travel & Transportation (10題)
+    ========================================================== -->
+    <div class="topic-title">主題 2｜旅遊與交通 Travel & Transportation</div>
+
+    <div class="section-title">閱讀理解 - 1</div>
+    <div class="article">
+      <p><strong>文章 1:</strong></p>
+      <p>Traveling has become an essential part of modern life, with millions of people traveling for both business and leisure every year. As more people travel, the demand for reliable and efficient transportation services is growing. The airline industry, for example, has seen significant growth in recent years, with budget airlines offering more affordable options for travelers.</p>
+      <p>However, traveling can sometimes be stressful, especially when dealing with long lines at airports or delays in flight schedules. To address these issues, many airports are introducing more streamlined processes, such as automated check-in kiosks and biometric security screening. These technologies are designed to reduce wait times and make the travel experience smoother for passengers.</p>
+      <p>In addition to air travel, public transportation systems are also evolving to meet the needs of growing populations in urban areas. Many cities around the world are investing in modernizing their transit systems, making them more efficient and accessible. High-speed trains, for instance, are becoming increasingly popular as an alternative to domestic flights, offering faster and more comfortable travel between major cities.</p>
+      <p>As the travel and transportation industries continue to expand, the key to success lies in providing convenience and reliability for customers. Whether it is through technological advancements, improved services, or better infrastructure, the goal is to make travel easier, faster, and more enjoyable for everyone.</p>
+    </div>
+
+    <!-- Travel Q1-5 -->
+    <div class="question">
+      <p><strong>問題 11:</strong> According to the article, what has contributed to the growth of the airline industry?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q1" value="a" onclick="showAnswer('travel',1,'a')"> The availability of budget airlines offering affordable options.</label></li>
+        <li><label><input type="radio" name="travel_q1" value="b" onclick="showAnswer('travel',1,'b')"> The reduction of security measures at airports.</label></li>
+        <li><label><input type="radio" name="travel_q1" value="c" onclick="showAnswer('travel',1,'c')"> The expansion of high-speed trains.</label></li>
+        <li><label><input type="radio" name="travel_q1" value="d" onclick="showAnswer('travel',1,'d')"> Increased investment in airport infrastructure.</label></li>
+      </ul>
+      <div id="travel_answer1" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 12:</strong> What is one way airports are addressing delays and long lines?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q2" value="a" onclick="showAnswer('travel',2,'a')"> By eliminating all security measures.</label></li>
+        <li><label><input type="radio" name="travel_q2" value="b" onclick="showAnswer('travel',2,'b')"> By introducing automated check-in kiosks and biometric screening.</label></li>
+        <li><label><input type="radio" name="travel_q2" value="c" onclick="showAnswer('travel',2,'c')"> By reducing the number of flights available.</label></li>
+        <li><label><input type="radio" name="travel_q2" value="d" onclick="showAnswer('travel',2,'d')"> By offering more affordable flight options.</label></li>
+      </ul>
+      <div id="travel_answer2" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 13:</strong> What is a feature of high-speed trains mentioned in the article?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q3" value="a" onclick="showAnswer('travel',3,'a')"> They are cheaper than domestic flights.</label></li>
+        <li><label><input type="radio" name="travel_q3" value="b" onclick="showAnswer('travel',3,'b')"> They offer faster and more comfortable travel between major cities.</label></li>
+        <li><label><input type="radio" name="travel_q3" value="c" onclick="showAnswer('travel',3,'c')"> They have limited routes between cities.</label></li>
+        <li><label><input type="radio" name="travel_q3" value="d" onclick="showAnswer('travel',3,'d')"> They are only available in rural areas.</label></li>
+      </ul>
+      <div id="travel_answer3" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 14:</strong> What do modern transportation systems focus on?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q4" value="a" onclick="showAnswer('travel',4,'a')"> Increasing the cost of tickets for passengers.</label></li>
+        <li><label><input type="radio" name="travel_q4" value="b" onclick="showAnswer('travel',4,'b')"> Making transportation more efficient and accessible.</label></li>
+        <li><label><input type="radio" name="travel_q4" value="c" onclick="showAnswer('travel',4,'c')"> Reducing the number of vehicles on the road.</label></li>
+        <li><label><input type="radio" name="travel_q4" value="d" onclick="showAnswer('travel',4,'d')"> Offering fewer routes to save costs.</label></li>
+      </ul>
+      <div id="travel_answer4" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 15:</strong> What is a key to success in the travel and transportation industries?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q5" value="a" onclick="showAnswer('travel',5,'a')"> Increasing the cost of tickets.</label></li>
+        <li><label><input type="radio" name="travel_q5" value="b" onclick="showAnswer('travel',5,'b')"> Providing convenience and reliability for customers.</label></li>
+        <li><label><input type="radio" name="travel_q5" value="c" onclick="showAnswer('travel',5,'c')"> Limiting travel options to reduce demand.</label></li>
+        <li><label><input type="radio" name="travel_q5" value="d" onclick="showAnswer('travel',5,'d')"> Reducing the number of transportation options available.</label></li>
+      </ul>
+      <div id="travel_answer5" class="answer-explanation"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">閱讀理解 - 2</div>
+    <div class="article">
+      <p><strong>文章 2:</strong></p>
+      <p>As the global population continues to grow, the demand for sustainable travel options is also increasing. More people are becoming aware of the environmental impact of their travel choices, and many are seeking greener alternatives. Public transportation systems, including buses and trains, are being redesigned to reduce carbon emissions and energy consumption. Electric buses and energy-efficient trains are being introduced in cities worldwide to promote eco-friendly travel.</p>
+      <p>Additionally, many travelers are choosing bicycles as a sustainable mode of transport. Cities around the world are investing in bike lanes and bike-sharing programs to encourage this environmentally friendly option. Not only is cycling a great way to reduce one's carbon footprint, but it also promotes a healthier lifestyle.</p>
+      <p>For long-distance travel, high-speed trains and electric vehicles are becoming more popular. These transportation options provide faster and greener alternatives to traditional modes of transport such as planes and cars. The goal is to reduce the reliance on fossil fuels and make transportation more sustainable for future generations.</p>
+      <p>In conclusion, as the world continues to face environmental challenges, it is essential to adopt sustainable travel practices. By choosing greener modes of transport, we can reduce our impact on the planet and contribute to a more sustainable future.</p>
+    </div>
+
+    <!-- Travel Q6-10 -->
+    <div class="question">
+      <p><strong>問題 16:</strong> What is one reason why people are choosing greener travel options?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q6" value="a" onclick="showAnswer('travel',6,'a')"> To save money on transportation.</label></li>
+        <li><label><input type="radio" name="travel_q6" value="b" onclick="showAnswer('travel',6,'b')"> To reduce their environmental impact.</label></li>
+        <li><label><input type="radio" name="travel_q6" value="c" onclick="showAnswer('travel',6,'c')"> To avoid traffic jams.</label></li>
+        <li><label><input type="radio" name="travel_q6" value="d" onclick="showAnswer('travel',6,'d')"> To travel more comfortably.</label></li>
+      </ul>
+      <div id="travel_answer6" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 17:</strong> What is one feature of sustainable public transportation?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q7" value="a" onclick="showAnswer('travel',7,'a')"> The use of electric buses and energy-efficient trains.</label></li>
+        <li><label><input type="radio" name="travel_q7" value="b" onclick="showAnswer('travel',7,'b')"> The reduction of public transport availability.</label></li>
+        <li><label><input type="radio" name="travel_q7" value="c" onclick="showAnswer('travel',7,'c')"> The introduction of gas-powered buses.</label></li>
+        <li><label><input type="radio" name="travel_q7" value="d" onclick="showAnswer('travel',7,'d')"> The elimination of bike-sharing programs.</label></li>
+      </ul>
+      <div id="travel_answer7" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 18:</strong> What are some benefits of cycling as a mode of transport?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q8" value="a" onclick="showAnswer('travel',8,'a')"> It reduces carbon emissions and promotes a healthier lifestyle.</label></li>
+        <li><label><input type="radio" name="travel_q8" value="b" onclick="showAnswer('travel',8,'b')"> It increases air pollution.</label></li>
+        <li><label><input type="radio" name="travel_q8" value="c" onclick="showAnswer('travel',8,'c')"> It is only available in rural areas.</label></li>
+        <li><label><input type="radio" name="travel_q8" value="d" onclick="showAnswer('travel',8,'d')"> It is the least energy-efficient mode of transport.</label></li>
+      </ul>
+      <div id="travel_answer8" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 19:</strong> What are electric vehicles helping to reduce?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q9" value="a" onclick="showAnswer('travel',9,'a')"> The cost of fuel.</label></li>
+        <li><label><input type="radio" name="travel_q9" value="b" onclick="showAnswer('travel',9,'b')"> Fossil fuel reliance and carbon emissions.</label></li>
+        <li><label><input type="radio" name="travel_q9" value="c" onclick="showAnswer('travel',9,'c')"> Noise pollution in urban areas.</label></li>
+        <li><label><input type="radio" name="travel_q9" value="d" onclick="showAnswer('travel',9,'d')"> The demand for high-speed trains.</label></li>
+      </ul>
+      <div id="travel_answer9" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 20:</strong> What is the goal of adopting sustainable travel practices?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="travel_q10" value="a" onclick="showAnswer('travel',10,'a')"> To increase travel costs.</label></li>
+        <li><label><input type="radio" name="travel_q10" value="b" onclick="showAnswer('travel',10,'b')"> To reduce environmental impact and contribute to a sustainable future.</label></li>
+        <li><label><input type="radio" name="travel_q10" value="c" onclick="showAnswer('travel',10,'c')"> To make transportation less efficient.</label></li>
+        <li><label><input type="radio" name="travel_q10" value="d" onclick="showAnswer('travel',10,'d')"> To encourage air travel.</label></li>
+      </ul>
+      <div id="travel_answer10" class="answer-explanation"></div>
+    </div>
+
+    <!-- =========================================================
+         主題 3｜銷售與行銷 Sales & Marketing (10題)
+    ========================================================== -->
+    <div class="topic-title">主題 3｜銷售與行銷 Sales & Marketing</div>
+
+    <div class="section-title">閱讀理解 - 1</div>
+    <div class="article">
+      <p><strong>文章 1:</strong></p>
+      <p>In today's highly competitive market, businesses are constantly looking for ways to attract more customers and increase sales. One of the most effective strategies is through promotional activities. Companies often offer limited-time discounts, bundle deals, and seasonal sales events to create a sense of urgency and encourage customers to make a purchase.</p>
+      <p>Advertising also plays a crucial role in the success of promotional campaigns. A well-crafted advertisement can grab the attention of potential customers, convey the key benefits of a product or service, and persuade them to take action. Many companies use a combination of online and offline advertising channels, such as social media, television, print, and outdoor billboards, to reach a wider audience.</p>
+      <p>For instance, a clothing retailer might launch a summer sale campaign, offering a 20% discount on all items in the store. To promote this sale, they may use social media ads, posters in malls, and television commercials to spread the word. The goal is to create excitement and drive more foot traffic to the store or website.</p>
+      <p>In addition to discounts, companies often rely on loyalty programs to retain customers and encourage repeat purchases. By offering rewards points or exclusive discounts to repeat buyers, businesses can create long-term customer loyalty and increase their sales over time.</p>
+    </div>
+
+    <!-- Sales Q1-5 -->
+    <div class="question">
+      <p><strong>問題 21:</strong> What is one effective strategy to increase sales mentioned in the article?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q1" value="a" onclick="showAnswer('sales',1,'a')"> Offering discounts and bundle deals.</label></li>
+        <li><label><input type="radio" name="sales_q1" value="b" onclick="showAnswer('sales',1,'b')"> Decreasing advertising spending.</label></li>
+        <li><label><input type="radio" name="sales_q1" value="c" onclick="showAnswer('sales',1,'c')"> Reducing the number of products available.</label></li>
+        <li><label><input type="radio" name="sales_q1" value="d" onclick="showAnswer('sales',1,'d')"> Ignoring customer feedback.</label></li>
+      </ul>
+      <div id="sales_answer1" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 22:</strong> How does advertising contribute to promotional campaigns?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q2" value="a" onclick="showAnswer('sales',2,'a')"> By increasing product prices.</label></li>
+        <li><label><input type="radio" name="sales_q2" value="b" onclick="showAnswer('sales',2,'b')"> By grabbing customers' attention and persuading them to buy.</label></li>
+        <li><label><input type="radio" name="sales_q2" value="c" onclick="showAnswer('sales',2,'c')"> By focusing on long-term customer relationships.</label></li>
+        <li><label><input type="radio" name="sales_q2" value="d" onclick="showAnswer('sales',2,'d')"> By avoiding discounts and promotions.</label></li>
+      </ul>
+      <div id="sales_answer2" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 23:</strong> What channels do companies use for advertising, according to the article?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q3" value="a" onclick="showAnswer('sales',3,'a')"> Only social media.</label></li>
+        <li><label><input type="radio" name="sales_q3" value="b" onclick="showAnswer('sales',3,'b')"> A combination of online and offline channels, including social media, television, print, and billboards.</label></li>
+        <li><label><input type="radio" name="sales_q3" value="c" onclick="showAnswer('sales',3,'c')"> Only outdoor billboards.</label></li>
+        <li><label><input type="radio" name="sales_q3" value="d" onclick="showAnswer('sales',3,'d')"> Only print advertisements in newspapers.</label></li>
+      </ul>
+      <div id="sales_answer3" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 24:</strong> What is the goal of a promotional campaign, according to the article?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q4" value="a" onclick="showAnswer('sales',4,'a')"> To increase the number of products in stock.</label></li>
+        <li><label><input type="radio" name="sales_q4" value="b" onclick="showAnswer('sales',4,'b')"> To create excitement and encourage purchases.</label></li>
+        <li><label><input type="radio" name="sales_q4" value="c" onclick="showAnswer('sales',4,'c')"> To reduce advertising expenses.</label></li>
+        <li><label><input type="radio" name="sales_q4" value="d" onclick="showAnswer('sales',4,'d')"> To limit customer interaction with the product.</label></li>
+      </ul>
+      <div id="sales_answer4" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 25:</strong> How do loyalty programs help businesses?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q5" value="a" onclick="showAnswer('sales',5,'a')"> By offering rewards to customers for their loyalty.</label></li>
+        <li><label><input type="radio" name="sales_q5" value="b" onclick="showAnswer('sales',5,'b')"> By discouraging repeat purchases.</label></li>
+        <li><label><input type="radio" name="sales_q5" value="c" onclick="showAnswer('sales',5,'c')"> By increasing the initial price of products.</label></li>
+        <li><label><input type="radio" name="sales_q5" value="d" onclick="showAnswer('sales',5,'d')"> By reducing the number of products available.</label></li>
+      </ul>
+      <div id="sales_answer5" class="answer-explanation"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-title">閱讀理解 - 2</div>
+    <div class="article">
+      <p><strong>文章 2:</strong></p>
+      <p>In the world of digital marketing, email campaigns are one of the most effective ways to engage with customers. Brands often send out newsletters, promotions, and personalized offers to their subscribers. These emails are crafted to resonate with the audience, highlighting relevant products or services based on past behavior or preferences.</p>
+      <p>Another popular marketing tool is influencer marketing, where companies collaborate with social media influencers to promote their products. Influencers can reach a large audience quickly, and their recommendations often carry more weight with their followers compared to traditional advertising.</p>
+      <p>Additionally, search engine optimization (SEO) plays a crucial role in driving traffic to a company's website. By optimizing website content with relevant keywords and improving site structure, companies can rank higher on search engines like Google, making it easier for potential customers to find their products.</p>
+      <p>Finally, data analytics is becoming increasingly important in marketing. By analyzing customer data, businesses can make more informed decisions about their campaigns, targeting the right audience with the right message at the right time.</p>
+    </div>
+
+    <!-- Sales Q6-10 -->
+    <div class="question">
+      <p><strong>問題 26:</strong> What is one way brands engage with customers online?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q6" value="a" onclick="showAnswer('sales',6,'a')"> By sending newsletters and personalized offers.</label></li>
+        <li><label><input type="radio" name="sales_q6" value="b" onclick="showAnswer('sales',6,'b')"> By reducing their online presence.</label></li>
+        <li><label><input type="radio" name="sales_q6" value="c" onclick="showAnswer('sales',6,'c')"> By avoiding email communication.</label></li>
+        <li><label><input type="radio" name="sales_q6" value="d" onclick="showAnswer('sales',6,'d')"> By removing their product listings from websites.</label></li>
+      </ul>
+      <div id="sales_answer6" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 27:</strong> What is influencer marketing?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q7" value="a" onclick="showAnswer('sales',7,'a')"> A form of advertising using social media influencers to promote products.</label></li>
+        <li><label><input type="radio" name="sales_q7" value="b" onclick="showAnswer('sales',7,'b')"> A method of increasing the number of emails sent to customers.</label></li>
+        <li><label><input type="radio" name="sales_q7" value="c" onclick="showAnswer('sales',7,'c')"> A technique for improving website search engine rankings.</label></li>
+        <li><label><input type="radio" name="sales_q7" value="d" onclick="showAnswer('sales',7,'d')"> A way of increasing the product prices for high-demand items.</label></li>
+      </ul>
+      <div id="sales_answer7" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 28:</strong> What is the role of SEO in marketing?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q8" value="a" onclick="showAnswer('sales',8,'a')"> To optimize content and improve website ranking on search engines.</label></li>
+        <li><label><input type="radio" name="sales_q8" value="b" onclick="showAnswer('sales',8,'b')"> To reduce the number of customers visiting a website.</label></li>
+        <li><label><input type="radio" name="sales_q8" value="c" onclick="showAnswer('sales',8,'c')"> To increase email subscriptions.</label></li>
+        <li><label><input type="radio" name="sales_q8" value="d" onclick="showAnswer('sales',8,'d')"> To improve customer service response time.</label></li>
+      </ul>
+      <div id="sales_answer8" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 29:</strong> How can companies use customer data in marketing?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q9" value="a" onclick="showAnswer('sales',9,'a')"> By analyzing data to make informed marketing decisions.</label></li>
+        <li><label><input type="radio" name="sales_q9" value="b" onclick="showAnswer('sales',9,'b')"> By ignoring customer behavior and preferences.</label></li>
+        <li><label><input type="radio" name="sales_q9" value="c" onclick="showAnswer('sales',9,'c')"> By limiting product offerings.</label></li>
+        <li><label><input type="radio" name="sales_q9" value="d" onclick="showAnswer('sales',9,'d')"> By decreasing website traffic.</label></li>
+      </ul>
+      <div id="sales_answer9" class="answer-explanation"></div>
+    </div>
+
+    <div class="question">
+      <p><strong>問題 30:</strong> What is the importance of data analytics in marketing?</p>
+      <ul class="choices">
+        <li><label><input type="radio" name="sales_q10" value="a" onclick="showAnswer('sales',10,'a')"> It helps businesses make informed decisions based on customer data.</label></li>
+        <li><label><input type="radio" name="sales_q10" value="b" onclick="showAnswer('sales',10,'b')"> It increases the number of products offered.</label></li>
+        <li><label><input type="radio" name="sales_q10" value="c" onclick="showAnswer('sales',10,'c')"> It reduces the importance of online advertising.</label></li>
+        <li><label><input type="radio" name="sales_q10" value="d" onclick="showAnswer('sales',10,'d')"> It lowers the cost of marketing campaigns.</label></li>
+      </ul>
+      <div id="sales_answer10" class="answer-explanation"></div>
+    </div>
+
+    <!-- 最終總分 -->
+    <div class="final">
+      <button type="button" class="submit-btn" onclick="showTotalScore()">📊 一次算總分（30 題）</button>
+      <div id="total_result" class="result"></div>
+      <div id="total_detail" class="subresult"></div>
+    </div>
+
+  </div><!-- /wrap -->
+
+  <script>
+    // ===== 正確答案與解析（你原本那套，全部補齊，且用統一函式管理） =====
+    const correct = {
+      office: {1:"a",2:"a",3:"b",4:"b",5:"b",6:"b",7:"b",8:"a",9:"b",10:"b"},
+      travel: {1:"a",2:"b",3:"b",4:"b",5:"b",6:"b",7:"a",8:"a",9:"b",10:"b"},
+      sales:  {1:"a",2:"b",3:"b",4:"b",5:"a",6:"a",7:"a",8:"a",9:"a",10:"a"}
+    };
+
+    const explain = {
+      office: {
+        1:"Open-plan offices encourage face-to-face interactions by removing barriers between employees, which can enhance communication and teamwork.",
+        2:"One challenge of remote work is that employees may feel isolated due to the lack of face-to-face interactions.",
+        3:"Companies are introducing quiet zones or soundproof booths to help employees focus in open-plan offices.",
+        4:"Distractions in open-plan offices, such as conversations and noise, can impact concentration.",
+        5:"Remote work can lead to feelings of isolation and difficulties in collaboration.",
+        6:"Teamwork is important for completing tasks that require multiple skills and perspectives.",
+        7:"Team-building exercises are designed to improve teamwork by fostering trust and cooperation.",
+        8:"Effective communication and conflict resolution skills are key to successful teamwork.",
+        9:"Companies help resolve conflicts by providing training and mentorship to employees.",
+        10:"Effective teamwork improves productivity and creates a positive work environment."
+      },
+      travel: {
+        1:"The growth of budget airlines offering affordable options has contributed to the expansion of the airline industry.",
+        2:"Automated check-in kiosks and biometric screening are technologies being introduced to address delays and long lines at airports.",
+        3:"High-speed trains offer faster and more comfortable travel between major cities, providing an alternative to domestic flights.",
+        4:"Modern transportation systems focus on making transit more efficient and accessible for passengers.",
+        5:"The key to success is providing convenience and reliability for customers.",
+        6:"People choose greener travel options to reduce their environmental impact.",
+        7:"Sustainable public transportation features electric buses and energy-efficient trains.",
+        8:"Cycling reduces carbon emissions and promotes a healthier lifestyle.",
+        9:"Electric vehicles help reduce reliance on fossil fuels and decrease carbon emissions.",
+        10:"The goal is to reduce environmental impact and contribute to a sustainable future."
+      },
+      sales: {
+        1:"Offering discounts and bundle deals are effective strategies to increase sales by attracting more customers.",
+        2:"Advertising helps by grabbing customers' attention and persuading them to make a purchase.",
+        3:"Companies use a combination of online and offline advertising channels, such as social media, television, print, and billboards, to reach a wider audience.",
+        4:"The goal of promotional campaigns is to create excitement and encourage customers to make purchases.",
+        5:"Loyalty programs help businesses retain customers and encourage repeat purchases by offering rewards.",
+        6:"Brands engage with customers online by sending newsletters and personalized offers.",
+        7:"Influencer marketing involves collaborating with social media influencers to promote products.",
+        8:"SEO helps improve website ranking on search engines, making it easier for customers to find the business.",
+        9:"By analyzing customer data, businesses can make more informed decisions about their marketing campaigns.",
+        10:"Data analytics is important because it helps businesses make informed decisions based on customer data."
+      }
+    };
+
+    function showAnswer(topic, num, selected){
+      const box = document.getElementById(`${topic}_answer${num}`);
+      box.style.display = "block";
+
+      if(selected === correct[topic][num]){
+        box.innerHTML = "<strong>正確！</strong> " + explain[topic][num];
+        box.style.background = "#d4edda";
+      }else{
+        box.innerHTML = "<strong>錯誤！</strong> " + explain[topic][num];
+        box.style.background = "#f8d7da";
+      }
+    }
+
+    function scoreTopic(topic){
+      let s = 0;
+      for(let i=1;i<=10;i++){
+        const checked = document.querySelector(`input[name="${topic}_q${i}"]:checked`);
+        if(checked && checked.value === correct[topic][i]) s++;
+      }
+      return s;
+    }
+
+    function showTotalScore(){
+      const sOffice = scoreTopic("office");
+      const sTravel = scoreTopic("travel");
+      const sSales  = scoreTopic("sales");
+      const total = sOffice + sTravel + sSales;
+
+      document.getElementById("total_result").innerText = `你的總分：${total} / 30`;
+      document.getElementById("total_detail").innerText =
+        `分項：職場 ${sOffice}/10｜旅遊 ${sTravel}/10｜行銷 ${sSales}/10`;
+    }
+
+    function showAllAnswers(){
+      // 把每題的解析框都打開（不管你有沒有點選）
+      ["office","travel","sales"].forEach(topic=>{
+        for(let i=1;i<=10;i++){
+          const box = document.getElementById(`${topic}_answer${i}`);
+          box.style.display = "block";
+          box.innerHTML = `<strong>解析：</strong> ${explain[topic][i]}`;
+          box.style.background = "#f1f1f1";
+        }
+      });
+      scrollToTop();
+    }
+
+    function scrollToTop(){
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
